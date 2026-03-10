@@ -1,0 +1,43 @@
+{
+  "transcript_id": "transcript_a",
+  "client_name": "Robert Johnson",
+  "crm_updates": [
+    {
+      "field_name": "allocation",
+      "current_value": "60% equity / 40% fixed income",
+      "new_value": "100% equity",
+      "confidence": "high",
+      "rationale": "Robert explicitly stated he wants to move to 100% equity and Mike confirmed this instruction."
+    },
+    {
+      "field_name": "beneficiary",
+      "current_value": null,
+      "new_value": "Sarah Johnson, born March 15, 1995",
+      "confidence": "high",
+      "rationale": "Robert clearly instructed to add his daughter as a beneficiary and Mike acknowledged this."
+    }
+  ],
+  "action_items": [
+    {
+      "description": "Complete the trades to adjust portfolio allocation to 100% equity",
+      "assignee": "operations",
+      "priority": "high"
+    },
+    {
+      "description": "Prepare paperwork to add Sarah Johnson as a beneficiary on the trust",
+      "assignee": "operations",
+      "priority": "high"
+    }
+  ],
+  "flagged_for_review": [
+    {
+      "item": "Change in portfolio allocation to 100% equity",
+      "reason": "Significant allocation change of 40% requires human review.",
+      "source_quote": "I want to move from your current 60/40 allocation to 100% equity?"
+    }
+  ],
+  "follow_up_email": {
+    "subject": "Next Steps for Your Portfolio and Trust Update",
+    "body": "Hi Robert,\n\nIt was great meeting with you! I'm pleased to confirm that we will be moving your portfolio allocation to 100% equity as you requested. Additionally, I will prepare the paperwork to add your daughter, Sarah, as a beneficiary on the trust.\n\nWe aim to complete the trades within the week and will keep you updated on the progress. If you have any further questions or thoughts in the meantime, feel free to reach out.\n\nBest regards,\nMike"
+  }
+}

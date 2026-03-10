@@ -1,0 +1,23 @@
+Attendees: Mike Torres (Advisor), Raj Patel (Client), Priya Patel (Client's spouse)
+
+Mike: Raj, Priya — thanks for coming in. Let's talk about the year ahead.
+
+Raj: I want to go big this year. I've been reading about AI stocks and I think we should put at least 40% of the portfolio into tech. Let's cut the bond allocation way down.
+
+Mike: That would be a pretty concentrated bet. Priya, what are your thoughts?
+
+Priya: I'm not comfortable with that at all. We have two kids in college in three years. I don't want to be gambling with their tuition money.
+
+Raj: It's not gambling, it's investing. Fine — what about 25% in tech and we keep the rest as is?
+
+Priya: I could maybe live with 15%. But I want us to keep enough in safe assets to cover four years of tuition no matter what.
+
+Raj: Okay, fine. 15% tech, and we ring-fence tuition money. Mike, can you figure out what that looks like?
+
+Mike: I'll model a few scenarios. Just to confirm — you both agree on increasing tech exposure to around 15% and setting aside a tuition reserve?
+
+Raj: Yes.
+
+Priya: Yes, that works.
+
+Mike: Great. I'll also rebalance the rest to keep your overall risk in the moderate range. I'll send you the proposal by Friday.

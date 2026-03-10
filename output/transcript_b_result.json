@@ -1,0 +1,31 @@
+{
+  "transcript_id": "transcript_b",
+  "client_name": "Linda Chen",
+  "crm_updates": [
+    {
+      "field_name": "phone_number",
+      "current_value": null,
+      "new_value": "415-555-0192",
+      "confidence": "medium",
+      "rationale": "The client clearly stated her new phone number."
+    }
+  ],
+  "action_items": [
+    {
+      "description": "Send modeling for 50/50 equity-to-fixed-income allocation",
+      "assignee": "advisor",
+      "priority": "medium"
+    }
+  ],
+  "flagged_for_review": [
+    {
+      "item": "Potential change in investment allocation to 50/50",
+      "reason": "Client expressed interest but deferred decision.",
+      "source_quote": "Yeah, that sounds reasonable. Let me think about it though — don't do anything yet."
+    }
+  ],
+  "follow_up_email": {
+    "subject": "Next Steps on Your Investment Allocation",
+    "body": "Hi Linda,\n\nThank you for our conversation! I appreciate your openness about your investment strategy. As discussed, I will prepare a model for a 50/50 equity-to-fixed-income allocation for your review. Once I send that over, we can evaluate it together at our next meeting.\n\nAlso, I’ve updated your contact information with your new phone number. If you have any questions or need further assistance in the meantime, feel free to reach out.\n\nLooking forward to our next discussion!\n\nBest regards,\nMike"
+  }
+}

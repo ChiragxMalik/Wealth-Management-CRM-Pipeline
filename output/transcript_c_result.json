@@ -1,0 +1,37 @@
+{
+  "transcript_id": "transcript_c",
+  "client_name": "Raj Patel & Priya Patel",
+  "crm_updates": [
+    {
+      "field_name": "allocation",
+      "current_value": null,
+      "new_value": "Increase tech allocation to 15% of portfolio",
+      "confidence": "high",
+      "rationale": "Both Raj and Priya explicitly agreed on increasing tech exposure to 15%."
+    },
+    {
+      "field_name": "tuition_reserve",
+      "current_value": null,
+      "new_value": "Establish a reserve to cover four years of tuition",
+      "confidence": "high",
+      "rationale": "Both Raj and Priya explicitly agreed on setting aside tuition money."
+    }
+  ],
+  "action_items": [
+    {
+      "description": "Model scenarios for the new allocation and tuition reserve",
+      "assignee": "advisor",
+      "priority": "high"
+    },
+    {
+      "description": "Send proposal by Friday",
+      "assignee": "advisor",
+      "priority": "high"
+    }
+  ],
+  "flagged_for_review": [],
+  "follow_up_email": {
+    "subject": "Next Steps on Portfolio Allocation and Tuition Reserve",
+    "body": "Dear Raj and Priya,\n\nThank you for our productive meeting. I appreciate your willingness to adjust your portfolio strategy. As we discussed, we will increase the tech allocation to 15% and establish a reserve to cover four years of tuition for your children. \n\nI will model a few scenarios based on these changes and send you the proposal by Friday. If you have any further thoughts or questions in the meantime, please feel free to reach out.\n\nLooking forward to our continued collaboration.\n\nBest regards,\nMike"
+  }
+}

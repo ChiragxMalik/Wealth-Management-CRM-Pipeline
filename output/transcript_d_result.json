@@ -1,0 +1,52 @@
+{
+  "transcript_id": "transcript_d",
+  "client_name": "David Williams",
+  "crm_updates": [
+    {
+      "field_name": "retirement_date",
+      "current_value": "End of 2029",
+      "new_value": "End of 2027",
+      "confidence": "high",
+      "rationale": "David explicitly stated he is moving his retirement date to the end of next year."
+    },
+    {
+      "field_name": "allocation",
+      "current_value": null,
+      "new_value": "30% equity / 70% fixed income",
+      "confidence": "medium",
+      "rationale": "David agreed to Mike's recommendation to shift to a 30/70 allocation, but it was framed as a recommendation."
+    },
+    {
+      "field_name": "mailing_address",
+      "current_value": null,
+      "new_value": "742 Evergreen Terrace, Springfield, IL 62704",
+      "confidence": "medium",
+      "rationale": "David clearly stated his new mailing address."
+    },
+    {
+      "field_name": "social_security_start_age",
+      "current_value": 65,
+      "new_value": 67,
+      "confidence": "high",
+      "rationale": "David explicitly stated he is going to wait until age 67 to start Social Security."
+    }
+  ],
+  "action_items": [
+    {
+      "description": "Prepare a drawdown plan based on retiring at the end of 2027, 30/70 allocation, and Social Security at age 67.",
+      "assignee": "advisor",
+      "priority": "high"
+    }
+  ],
+  "flagged_for_review": [
+    {
+      "item": "Change in allocation to 30/70 equity-to-fixed-income",
+      "reason": "This is a significant allocation change (>20%) that requires human review.",
+      "source_quote": "I'd recommend moving to something like 30/70 equity-to-fixed-income over the next 12 months."
+    }
+  ],
+  "follow_up_email": {
+    "subject": "Retirement Planning Update and Next Steps",
+    "body": "Hi David,\n\nThank you for our meeting! I’m glad we could discuss your retirement plans and the adjustments needed as you move your retirement date to the end of next year. I’ll start preparing a drawdown plan based on your new timeline, the 30/70 allocation, and your decision to begin Social Security at age 67.\n\nI’ve also updated your mailing address to 742 Evergreen Terrace, Springfield, IL 62704. If you have any other changes or questions, feel free to reach out. I’ll keep you posted on the drawdown plan progress.\n\nBest regards,\nMike"
+  }
+}
